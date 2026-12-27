@@ -1,6 +1,6 @@
 # AGI Lab
 
-[Website](https://realbrother-agilab.github.io/en/) · [홈페이지](https://realbrother-agilab.github.io/) · [繁體中文](https://realbrother-agilab.github.io/zh-tw/) · [简体中文](https://realbrother-agilab.github.io/zh-cn/)
+[Website](https://realbrother-agilab.github.io/) · [한국어](https://realbrother-agilab.github.io/ko/) · [繁體中文](https://realbrother-agilab.github.io/zh-tw/) · [简体中文](https://realbrother-agilab.github.io/zh-cn/)
 
 AGI Lab is the AI research lab of Real Brother Inc. We look to how the brain works for the path to AGI, and research AI that keeps learning after deployment, from software down to chips.
 
@@ -14,7 +14,7 @@ AGI Lab is the AI research lab of Real Brother Inc. We look to how the brain wor
 
 ## Open source
 
-**AIBOM-N** checks, neuron by neuron, whether an AI model is still the signed original, even after it has been converted to a lower precision. [How it works](https://realbrother-agilab.github.io/en/aibom-n/)
+**AIBOM-N** checks, neuron by neuron, whether an AI model is still the signed original, even after it has been converted to a lower precision. [How it works](https://realbrother-agilab.github.io/aibom-n/)
 
 ![Thirty layers of 1,536 neurons each. Twenty neurons in layer 10 and five in layer 20 are marked in orange](https://raw.githubusercontent.com/RealBrother-AGILAB/.github/main/profile/slots.svg)
 
